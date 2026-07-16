@@ -1,0 +1,37 @@
+// Copy this file to profile.ts and fill in your own information.
+// lib/profile.ts is git-ignored — only this example file is committed.
+export const CANDIDATE_PROFILE = `
+NAME: Your Name
+CURRENT ROLE: Your current title @ Your company
+EXPERIENCE: X+ years in <your industry / domains>
+
+KEY ACHIEVEMENTS:
+- <A measurable result you're proud of>
+- <Another quantified achievement (e.g. "+22% conversion")>
+- <A notable project, launch, or award>
+
+CORE EXPERTISE:
+<Skill 1> · <Skill 2> · <Skill 3> · <Skill 4> · <Skill 5>
+
+TOOLS: <List the tools and technologies you work with>
+
+EDUCATION:
+- <School> — <Degree> (<years>)
+
+LEADERSHIP: <Any leadership, community, or mentorship roles (optional)>
+
+PORTFOLIO: yourportfolio.com
+Notable projects:
+- <Project 1 — short description>
+- <Project 2 — short description>
+
+TARGET ROLES (preferred): <Role 1>, <Role 2>, <Role 3>
+
+EXCLUDE: <Titles or levels you do NOT want (e.g. Intern, Junior)>
+
+LOCATION PREFERENCE (ranked):
+1. Remote — primary
+2. <City / Metro> — BONUS +10 points to opportunity_score
+3. <Region> — bonus +7
+4. <Country (other)>
+`.trim();
